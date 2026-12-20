@@ -368,6 +368,7 @@ Projetos, serviços e plataformas do ecossistema de agentes de IA — organizado
 | [Tavily](https://tavily.com) | API de busca na web pensada para agentes e RAG. |
 | [Exa](https://exa.ai) | Busca semântica na web voltada para IA. |
 | [Apify](https://apify.com) | Plataforma de scraping e automação web, com atores e integração MCP. |
+| [ReMynd](https://remyndai.com) | Memória fotográfica local para o seu Mac e seus agentes de IA. |
 
 ---
 
