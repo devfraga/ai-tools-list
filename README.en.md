@@ -357,6 +357,7 @@ Long-term memory layers that let agents remember context, preferences, and histo
 | [Meta AI](https://meta.ai) | Llama-based. WhatsApp/Messenger. | Free |
 | [Microsoft Copilot](https://copilot.microsoft.com) | Office 365 integration. Enterprise. | Free / Paid |
 | [Coze](https://coze.com) | ByteDance's agent builder. Visual workflow. Plugin marketplace. | Free / Paid |
+| [Seb AI](https://sebaioffical.lovable.app) | Free AI chat, no sign-up needed; free models S1 Mini/S1/S1 Pro/S2/Coder/S3, premium S4/S4.1, API available. All models trained by Seb AI Inc. | Free / Paid |
 
 ---
 
